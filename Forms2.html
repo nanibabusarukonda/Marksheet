@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>TSRTC General Bus Pass Application</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <img src="https://tgsrtc.telangana.gov.in/images/uploads/TGSRTC_logo_1_84315be041.webp"  width="100px" height="100px"><br>
+
+    <h2 align="center">TELANGANA STATE ROAD TRANSPORT CORPORATION</h2>
+    <h3 align="center">GENERAL BUS PASS APPLICATION</h3>
+
+    <form>
+
+    <fieldset>
+    <legend><b>Applicant Details</b></legend>
+    <table>
+    <tr>
+        <td>Name <span>*</span></td>
+        <td><input type="text" name="name" maxlength="20"></td>
+
+        <td>Father's / Guardian's Name <span>*</span></td>
+        <td><input type="text" name="father_name"></td>
+    </tr>
+
+    <tr>
+        <td>Date of birth <span>*</span> (dd/mm/yyyy)</td>
+        <td><input type="text" name="dob" placeholder="dd/mm/yyyy"></td>
+
+        <td>Gender <span>*</span></td>
+        <td>
+             <input type="radio" name="gender"> Female
+             <input type="radio" name="gender"> Male
+             <input type="radio" name="gender" > Others
+         </td>
+    </tr>
+
+     <tr>
+             <td>Age as on</td>
+              <td colspan="3">
+             Year(s) <input type="text" name="age_years" size="3">
+            Month(s) <input type="text" name="age_months" size="3">
+            Day(s) <input type="text" name="age_days" size="3">
+                    </td>
+     </tr>
+
+            <tr>
+                <td>WhatsApp No <span>*</span></td>
+                <td><input type="tel" name="whatsapp" maxlength="10"></td>
+
+                <td>Aadhaar No</td>
+                <td><input type="text" name="aadhaar"></td>
+            </tr>
+
+    <tr>
+             <td>Photo <span>*</span></td>
+             <td colspan="3">
+                 <input type="file" name="photo">
+                </td>
+    </tr>
+
+        <tr>
+            <td>E-mail Id <span>*</span></td>
+            <td colspan="3"><input type="email" name="email" size="40"></td>
+        </tr>
+     </table>
+    </fieldset>
+        <br>
+
+        <fieldset>
+     <legend><b>Residential Address Details</b></legend>
+<table>
+<tr>
+       <td>Applicant's Address <span>*</span></td>
+     <td>
+     <textarea name="address" rows="4" cols="35" maxlength="20"></textarea><br>
+
+     </td>
+
+      <td>District <span>*</span></td>
+      <td>
+    <select name="district">
+       <option>HYDERABAD</option>
+      <option>RANGAREDDY</option>
+      <option>MEDCHAL</option>
+       <option>OTHER</option>
+   </select>
+</td>
+</tr>
+
+<tr>
+       <td>Mandal <span>*</span></td>
+    <td>
+         <select name="mandal">
+        <option>HYDERABAD</option>
+        <option>OTHER</option>
+       </select>
+     </td>
+
+      <td>Village <span>*</span></td>
+     <td>
+         <select name="village">
+         <option>HYDERABAD</option>
+         <option>OTHER</option>
+      </td>
+</tr>
+    <tr>
+    <td>Pincode <span>*</span></td>
+    <td><input type="text" name="pincode"></td>
+
+    </tr>
+</table>
+ </fieldset> <br>
+     <fieldset>
+    <legend><b>Pass Type Details</b></legend>
+    <table>
+        <tr>
+            
+                 <td>City</td>
+    <td>
+        <select name="city">
+        <option>HYDERABAD</option>
+         <option>Hi-Tech City</option>
+          <option>Kacheguda</option>
+           <option>Others</option>
+           </select>
+    </td>
+          
+        </tr>
+    <tr>
+    <td>Pass Type</td>
+    <td>
+     <select name="pass_type">
+    <option>----select----</option>
+     <option>General Bus Pass</option>
+     <option>City Bus Pass</option>
+    <option>Student Pass</option>
+     </select>
+      </td>
+      </tr>
+      </table>
+     </fieldset>
+        <br>
+       <fieldset>
+        <legend>Mode of Payment & Pass Collection</legend>
+        <table>
+            <tr>
+                <td>Payment Mode<span>*</span></td>
+                   <td>
+                    <select name="Payment_Mode">
+                        <option>---Select Payment Mode</option>
+                        <option> Credit Card</option>
+                        <option> Debit Card</option>
+                        <option>UPI</option>
+                    </select>
+
+                </td>
+            </tr>
+            <tr>
+                <td>Pass Delivery Mode</td>
+                    <td>
+                    <select name="Pass_Delivery">
+                         <option>select Pass Delivery Mode</option>
+                    <option>Online</option>
+                    <option>bus Transport</option>
+                    <option>Others</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Center at which you want to Collect Pass</td>
+                <td>
+                    <select>
+                         <option>----select----</option> 
+                             <option>HYDERABAD</option>
+                              <option>LINGAMPALLI</option>
+                               <option>RAIDURG</option>
+                                <option>AMEERPET</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+       </fieldset>
+<div align="center">
+    <img src="https://cdn.sanity.io/images/141x4uzu/production/2ffb25389dac3b3b81e47ddb0af8ab253b746d56-1584x988.png" width="180" height="100"><br>
+    <input type="text">
+</div>
+
+
+        <div align="center">
+            <a href="https://docs.google.com/document/d/1qWA0GpkgEdUaXaA3ZzWJTcSa7VBse5gcZrmp9RvPxTs/edit?usp=sharing">Submit</a>
+        </div>
+
+    </form>
+
+</body>
+</html>
